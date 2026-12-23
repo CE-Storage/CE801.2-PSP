@@ -1,6 +1,6 @@
-# CE{code}-{abbreviation}: {course name} Course Repository
+# CE801.2-PSP: Principles of Scalable Programming Course Repository
 
-Welcome to the repository for {course name} course at Sharif University of Technology. This repository is a comprehensive collection of assignments, exam materials, lecture slides, and additional resources.
+Welcome to the repository for Principles of Scalable Programming course at Sharif University of Technology. This repository is a comprehensive collection of assignments, exam materials, lecture slides, and additional resources.
 
 ## Table of Contents
 
